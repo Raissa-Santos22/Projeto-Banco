@@ -13,6 +13,10 @@ require 'Banco.class.php';
     <h1>Banco Master</h1>
     <h3>Correntista</h3>
 
+    <form>
+    
+    </form>
+
     <?php
     $banco = new Banco();
     $con = $banco->conectar();
